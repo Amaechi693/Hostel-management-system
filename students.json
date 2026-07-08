@@ -1,0 +1,7 @@
+{
+    "00000": {
+        "name": "admin",
+        "password": "admin123",
+        "role": "admin"
+    }
+}

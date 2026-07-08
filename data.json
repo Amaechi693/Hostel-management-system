@@ -1,0 +1,36 @@
+{
+    "students": {
+        "00000": {
+            "name": "admin",
+            "password": "admin123",
+            "role": "admin"
+        },
+        "A7903": {
+            "name": "Jooseph",
+            "department": "computer",
+            "password": "020607",
+            "room": null,
+            "role": "user",
+            "fee_balance": 5000000
+        },
+        "A1284": {
+            "name": "Josepj",
+            "department": "Agric",
+            "password": "000000",
+            "room": null,
+            "role": "user",
+            "fee_balance": 5000000
+        }
+    },
+    "rooms": {},
+    "complaints": [
+        [
+            {
+                "student_id": "A7903",
+                "student_name": "Jooseph",
+                "message": "fan is not working",
+                "status": "Pending"
+            }
+        ]
+    ]
+}
