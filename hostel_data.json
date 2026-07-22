@@ -4,48 +4,8 @@
             "name": "admin",
             "password": "admin123",
             "role": "admin"
-        },
-        "A3555": {
-            "name": "Amaechi ",
-            "department": "Software engineering",
-            "password": "020607JJj",
-            "room": null,
-            "role": "user",
-            "fee_balance": 5000000
-        },
-        "A6186": {
-            "name": "Amaechi",
-            "department": "Software Engineering",
-            "password": "020607JJj",
-            "room": null,
-            "role": "user",
-            "fee_balance": 5000000
-        },
-        "A9775": {
-            "name": "Edith\\",
-            "department": "020607",
-            "password": "020607",
-            "room": null,
-            "role": "user",
-            "fee_balance": 5000000
-        },
-        "A3272": {
-            "name": "Joshua",
-            "department": "Software ",
-            "password": "020607",
-            "room": null,
-            "role": "user",
-            "fee_balance": 5000000
-        },
-        "A6195": {
-            "name": "Aamechi",
-            "department": "Software Engineering",
-            "password": "020607JJj",
-            "room": null,
-            "role": "user",
-            "fee_balance": 0
         }
     },
     "rooms": {},
-    "complaints": {}
+    "complaints": []
 }

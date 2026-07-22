@@ -1,4 +1,4 @@
-import json
+"""import json
 import random
 
 students = {}
@@ -148,12 +148,12 @@ def view_rooms():
      print("No rooms available")
      return
 
-    """for room_no, room_info in rooms.items():
+    for room_no, room_info in rooms.items():
         print("========= ALL ROOMS ============")
         print(f"\n Room number: {room_no}")
         print(f" Room capacity: {room_info['capacity']}")
         print(f"Occupants: {room_info['occupants']}")
-        print("======================================")"""
+        print("======================================")
 
 def search_rooms():
     room_no = input("Enter Room number: ")
@@ -434,4 +434,4 @@ while True:
 
         
 
-    
+    """
